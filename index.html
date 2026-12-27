@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Consultoria comercial</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      font-family: system-ui, sans-serif;
+      color: #f5f9f2;
+      background: #101e19;
+    }
+
+    body {
+      margin: 0;
+    }
+
+    main {
+      box-sizing: border-box;
+      display: grid;
+      align-items: center;
+      min-height: 100vh;
+      padding: clamp(1.5rem, 7vw, 7rem);
+      background:
+        radial-gradient(ellipse at 95% 10%, #365b44, transparent 60%),
+        #101e19;
+    }
+
+    .hero {
+      width: min(100%, 72rem);
+      margin-inline: auto;
+      padding-block: clamp(2.5rem, 8vw, 6rem);
+      border-block: 1px solid #8fb59c66;
+    }
+
+    h1 {
+      max-width: 12ch;
+      margin: 0;
+      font-size: clamp(2.35rem, 8vw, 6rem);
+      line-height: 1;
+      letter-spacing: -0.06em;
+    }
+
+    p {
+      max-width: 47ch;
+      margin: 1.5rem 0 2rem;
+      color: #d0e1d4;
+      font-size: clamp(1rem, 2vw, 1.25rem);
+      line-height: 1.6;
+    }
+
+    button {
+      min-height: 3rem;
+      padding: 0.75rem 1.35rem;
+      border: 0;
+      border-radius: 0.5rem;
+      background: #d9f291;
+      color: #172418;
+      font: inherit;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #e8f9ba;
+    }
+
+    button:focus-visible {
+      outline: 2px solid #f5f9f2;
+      outline-offset: 4px;
+    }
+
+    [popover] {
+      box-sizing: border-box;
+      width: min(26rem, calc(100% - 2rem));
+      padding: 1.5rem;
+      border: 1px solid #8fb59c;
+      border-radius: 0.75rem;
+      background: #192e24;
+      color: inherit;
+    }
+
+    [popover]::backdrop {
+      background: #08110ccc;
+    }
+
+    [popover] p {
+      margin: 0 0 1rem;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <section class="hero" aria-labelledby="titulo">
+      <h1 id="titulo">Consultoria comercial</h1>
+      <p>Analisamos seu processo de vendas para identificar onde você perde oportunidades e propor melhorias para fechar mais negócios.</p>
+      <button type="button" popovertarget="demonstracao">Quero uma análise</button>
+    </section>
+  </main>
+  <div id="demonstracao" popover>
+    <p>Esta é uma demonstração de como você poderia solicitar uma análise comercial.</p>
+    <button type="button" popovertarget="demonstracao" popovertargetaction="hide">Fechar</button>
+  </div>
+</body>
+</html>
